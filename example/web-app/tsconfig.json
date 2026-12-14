@@ -1,0 +1,14 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "contentMappers": [
+    {
+      "package": "html-content-mapper",
+      "extensions": [".html"]
+    },
+    {
+      "package": "env-content-mapper",
+      "extensions": [".env"]
+    }
+  ],
+  "include": ["src"]
+}

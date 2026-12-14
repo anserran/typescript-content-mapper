@@ -1,0 +1,18 @@
+{
+  "name": "env-content-mapper",
+  "type": "module",
+  "exports": {
+    "./register": "./src/register.js"
+  },
+  "typescript": {
+    "contentMapper": {
+      "exec": [
+        "node",
+        "src/run.js"
+      ]
+    }
+  },
+  "dependencies": {
+    "@anserran/typescript-content-mapper": "workspace:*"
+  }
+}

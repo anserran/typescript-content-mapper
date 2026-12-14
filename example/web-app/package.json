@@ -1,0 +1,16 @@
+{
+  "name": "web-app",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --runExternalCode",
+    "test": "node --import env-content-mapper/register --import html-content-mapper/register --test",
+    "main": "node --import env-content-mapper/register --import html-content-mapper/register src/index.ts"
+  },
+  "dependencies": {
+    "html-content-mapper": "workspace:*",
+    "env-content-mapper": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "7.1.1-rc"
+  }
+}

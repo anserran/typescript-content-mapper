@@ -1,0 +1,19 @@
+{
+  "name": "content-mappers",
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "typecheck": "pnpm -r --parallel typecheck",
+    "test": "pnpm -r --parallel test",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "prettier": "^3.10.2",
+    "prettier-plugin-organize-imports": "^4.3.0",
+    "typescript": "7.1.1-rc"
+  }
+}

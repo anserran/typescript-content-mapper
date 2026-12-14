@@ -1,0 +1,23 @@
+{
+  "name": "html-content-mapper",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./register": "./src/registerNodeLoader.ts"
+  },
+  "typescript": {
+    "contentMapper": {
+      "exec": [
+        "node",
+        "src/runContentMapper.ts"
+      ]
+    }
+  },
+  "scripts": {
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "@anserran/typescript-content-mapper": "workspace:*",
+    "cheerio": "^1.2.0"
+  }
+}
