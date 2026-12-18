@@ -4,6 +4,14 @@ A library to create your own TypeScript Content Mappers.
 
 ## Installation
 
+Update your `.npmrc`:
+
+```
+@anserran:registry=https://npm.pkg.github.com
+```
+
+and then:
+
 ```
 npm i @anserran/typescript-content-mapper
 ```
